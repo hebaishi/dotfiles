@@ -3,5 +3,11 @@ return {
   ft = "qf",
   ---@module "quicker"
   ---@type quicker.SetupOptions
-  opts = {},
+  opts = {
+    opts = {
+      wrap = true,
+      linebreak = true,
+      breakindent = true,
+    },
+  },
 }
