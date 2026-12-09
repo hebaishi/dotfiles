@@ -10,4 +10,4 @@ git:
 keybinding:
   commits:
     moveDownCommit: '<c-n>' # changed from <c-j>
-    moveUpCommit: '<c-p>'   # changed from <c-k>
+    moveUpCommit: '<c-p>' # changed from <c-k>
