@@ -17,5 +17,5 @@ sh autogen.sh
 ./configure
 make
 ./tmux -V
-sudo cp tmux /usr/bin/
+cp tmux ~/.local/bin/
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
