@@ -363,3 +363,4 @@ if [[ "${HERDR_ENV:-}" == "1" && -z "${TMUX:-}" ]]; then
     export TMUX_PANE="${HERDR_PANE_ID:-herdr}"
     export PATH="$HOME/dotfiles/herdr/shim:$PATH"
 fi
+export PATH="$HOME/android/platform-tools:$PATH"
